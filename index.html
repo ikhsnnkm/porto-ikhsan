@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" class="overscroll-none">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porto Ikhsan</title>
+
+    <link rel="stylesheet" href="src/style.css" />
+
+    <!-- FONT Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FONT Lora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body
+    class="font-[inter] text-[#ebebeb] bg-linear-to-tr from-[#212529] to-[#06070a]"
+  >
+    <!-- WRAPPER -->
+    <div class="max-w-7xl mx-auto px-4 min-h-screen flex flex-col">
+      <!-- NAVBAR -->
+      <nav class="flex justify-between items-center py-6 h-[15vh]">
+        <!-- LEFT SIDE -->
+        <div
+          class="flex items-center space-x-4 bg-[#ebebeb] text-[#06070a] py-2 px-4 rounded-2xl"
+        >
+          <h1 class="text-xl font-bold">Ikhsannkm.</h1>
+
+          <ul class="flex space-x-6 text-sm font-semibold">
+            <li
+              class="hover:scale-105 transition-all duration-300 hover:text-[#ffc01d]"
+            >
+              <a href="#about">About</a>
+            </li>
+            <li
+              class="hover:scale-105 transition-all duration-300 hover:text-[#ffc01d]"
+            >
+              <a href="#skill">Skills</a>
+            </li>
+            <li
+              class="hover:scale-105 transition-all duration-300 hover:text-[#ffc01d]"
+            >
+              <a href="#project">Project</a>
+            </li>
+            <li
+              class="hover:scale-105 transition-all duration-300 hover:text-[#ffc01d]"
+            >
+              <a href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="flex justify-end">
+          <button
+            class="py-2 px-4 bg-[#ffc01d] text-[#06070a] font-bold rounded-2xl hover:scale-105 transition-all duration-300 hover:bg-[#ffd774]"
+          >
+            Download CV
+          </button>
+        </div>
+      </nav>
+
+      <!-- HERO SECTION -->
+      <section
+        id="home"
+        class="flex flex-1 items-center min-h-[70vh] bg-linear-to-tr from-[#7231ff] to-[#c392ec] rounded-4xl"
+      >
+        <div
+          class="flex flex-col md:flex-row items-center justify-around w-full"
+        >
+          <!-- LEFT (TEXT) -->
+          <div class="text-left flex flex-col gap-4 md:w-1/2 pl-6">
+            <p
+              class="px-6 py-2 w-fit bg-[#ffc01d] rounded-xl text-[#06070a] text-md font-semibold hover:scale-105 transition-all duration-300 hover:bg-[#ffd774]"
+            >
+              Welcome To My Porto!
+            </p>
+            <h1 class="font-bold text-5xl md:text-6xl leading-tight">
+              MUHAMMAD IKHSAN KAMIL
+            </h1>
+            <p class="text-md opacity-80">As Full-stack Web Developer</p>
+
+            <div class="flex gap-4 mt-4">
+              <button
+                class="py-2 px-4 bg-[#ffc01d] text-[#06070a] font-semibold rounded-xl hover:scale-105 transition-all duration-300 hover:bg-[#ffd774]"
+              >
+                Contact Me
+              </button>
+              <button
+                class="py-2 px-4 border border-[#ffc01d] font-semibold rounded-xl hover:scale-105 transition-all duration-300 hover:bg-[#ffd774] hover:border-transparent hover:text-[#06070a]"
+              >
+                Connect
+              </button>
+            </div>
+          </div>
+
+          <!-- RIGHT (IMAGE) -->
+          <div
+            class="flex justify-end px-3 py-3 mx-6 my-6 bg-linear-to-tr from-[#18102b] to-transparent rounded-4xl"
+          >
+            <img
+              src="/hero.png"
+              alt="Hero Image"
+              class="w-[250px] md:w-[380px] lg:w-[350px] object-contain bg-transparent rounded-4xl hover:scale-105 transition-all duration-300"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- BONUS -->
+      <section class="h-[15vh] flex items-center justify-center w-3/4 mx-auto">
+        <p
+          class="text-center bg-[#ffc01d] rounded-4xl text-[#06070a] w-full py-2 font-bold hover:scale-105 transition-all duration-300 hover:bg-[#ffd774]"
+        >
+          - WEB DEVELOPER -
+        </p>
+      </section>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section
+      id="about"
+      class="min-h-screen bg-[#ebebeb] text-[#06070a] flex flex-col pt-6"
+    >
+      <div class="max-w-7xl mx-auto">
+        <!-- ABOUT HEADER -->
+        <div
+          class="flex flex-1 py-6 items-center font-[Lora] h-[10vh] justify-center"
+        >
+          <h1 class="font-bold tracking-tight text-8xl">MUHAMMAD</h1>
+          <div class="text-center">
+            <p class="text-3xl italic">IKHSAN</p>
+            <p class="text-4xl italic tracking-wide">KAMIL</p>
+          </div>
+        </div>
+        <!-- ABOUT CONTENT -->
+        <div class="h-[85vh] items-center justify-center grid grid-cols-2 py-6">
+          <!-- CONTENT LEFT -->
+          <div class="flex flex-col items-center gap-y-3 w-full mx-auto">
+            <h1
+              class="text-5xl font-md text-[#06070a] italic w-3/4 text-end leading-tight underline"
+            >
+              WHO'S this GUY!?
+            </h1>
+            <div
+              class="border bg-linear-to-tr from-[#7231ff] to-[#c392ec] p-4 rounded-2xl overflow-hidden backleading-tight hover:scale-105 transition-all duration-300"
+            >
+              <img
+                src="/about-content.jpeg"
+                alt="about-photo"
+                class="w-[175px] mx-auto object-cover rounded-xl"
+              />
+            </div>
+            <h1
+              class="text-5xl font-md text-[#06070a] italic w-3/4 leading-tight underline"
+            >
+              WHO'S this GUY!?
+            </h1>
+          </div>
+          <!-- CONTENT RIGHT -->
+          <div class="w-3/4">
+            <div class="flex flex-col gap-y-7">
+              <div class="items-end justify-end flex">
+                <h1 class="text-[#06070a] bg-[#ffc01d] font-[Lora] text-6xl">
+                  JADI...
+                </h1>
+              </div>
+              <div class="flex">
+                <p class="font-[Inter] w-3/4 mx-0 text-md font-semibold">
+                  Saya adalah mahasiswa Teknologi Informatika Universitas
+                  Kebangsaan Republik Indonesia yang aktif di lingkungan kampus
+                  dan memiliki ketertarikan besar dalam dunia pengembangan web.
+                  Saya memiliki ambisi tinggi untuk terus berkembang dan tidak
+                  ingin tertinggal dalam perkembangan teknologi, khususnya di
+                  bidang IT.
+                </p>
+              </div>
+              <div class="flex justify-end">
+                <p class="text-end w-3/4 font-[Inter] font-semibold text-md">
+                  Saat ini saya berfokus pada penguasaan fundamental web
+                  development seperti HTML, CSS, dan Tailwind CSS, serta
+                  berkomitmen untuk terus meningkatkan kemampuan teknis dan
+                  profesionalisme saya melalui pembelajaran berkelanjutan dan
+                  proyek nyata.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILL SECTION -->
+    <section
+      id="skill"
+      class="min-h-screen bg-linear-to-tr from-[#7231ff] to-[#c392ec]"
+    >
+      <div class="max-w-7xl mx-auto px-4 lg:px-8">
+        <!-- TagLine -->
+        <div class="flex flex-col items-center py-6">
+          <p
+            class="px-6 py-3 bg-[#ffc01d] rounded-xl text-[#06070a] text-md font-semibold"
+          >
+            YOU ASK ABOUT MY SKILL?
+          </p>
+          <p class="px-6 opacity-90">- Let me present to you -</p>
+        </div>
+        <!-- Skill Content -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pb-6 auto-rows-fr"
+        >
+          <!-- 1st Skill -->
+          <div
+            class="flex flex-col bg-[#06070a]/60 backdrop-blur-md rounded-2xl min-h-[225px] p-6 hover:scale-105 transition-all duration-300"
+          >
+            <h1 class="text-3xl font-[Inter] font-bold text-white">FrontEnd</h1>
+
+            <!-- Badges -->
+
+            <div class="font-[Inter] flex flex-wrap mt-auto gap-2">
+              <span
+                class="font-[Lora] rounded-4xl bg-white/10 py-2 px-4 text-sm font-semibold"
+                >HTML</span
+              >
+              <span class="font-[Lora] rounded-4xl bg-white/10 py-2 px-4"
+                >CSS</span
+              >
+              <span class="font-[Lora] rounded-4xl bg-white/10 py-2 px-4"
+                >JavaScript</span
+              >
+              <span class="font-[Lora] rounded-4xl bg-white/10 py-2 px-4"
+                >Tailwind</span
+              >
+              <span class="font-[Lora] rounded-4xl bg-white/10 py-2 px-4"
+                >ReactJS</span
+              >
+            </div>
+          </div>
+
+          <!-- 2nd Skill -->
+          <div
+            class="bg-white/10 backdrop-blur-md rounded-2xl min-h-[225px] p-6 flex items-center text-4xl font-semibold italic"
+          >
+            <div
+              class="text-center justify-center w-full hover:scale-105 transition-all duration-300"
+            >
+              <h1>BackEnd</h1>
+              <div>
+                <span>(Coming Soon)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3rd Skill -->
+          <div
+            class="bg-white/10 backdrop-blur-md rounded-2xl min-h-[225px] p-6 flex items-center text-4xl font-semibold italic"
+          >
+            <div
+              class="text-center justify-center w-full hover:scale-105 transition-all duration-300"
+            >
+              <h1>Database</h1>
+              <div>
+                <span>(Coming Soon)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4th Skill -->
+          <div
+            class="bg-white/10 backdrop-blur-md rounded-2xl min-h-[225px] p-6 flex items-center text-4xl font-semibold italic"
+          >
+            <div
+              class="text-center justify-center w-full hover:scale-105 transition-all duration-300"
+            >
+              <h1>Tools</h1>
+              <div>
+                <span>(Coming Soon)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5tf Skill -->
+          <div
+            class="bg-white/10 backdrop-blur-md rounded-2xl min-h-[225px] p-6 flex items-center text-4xl font-semibold italic"
+          >
+            <div
+              class="text-center justify-center w-full hover:scale-105 transition-all duration-300"
+            >
+              <h1>UI/UX</h1>
+              <div>
+                <span>(Coming Soon)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6th Skill -->
+          <div
+            class="bg-white/10 backdrop-blur-md rounded-2xl min-h-[225px] p-6 flex items-center text-4xl font-semibold italic"
+          >
+            <div
+              class="text-center justify-center w-full hover:scale-105 transition-all duration-300"
+            >
+              <h1>Etc</h1>
+              <div>
+                <span>(Coming Soon)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT SECTION -->
+    <section
+      class="min-h-screen bg-linear-to-tr from-[#212529] to-[#06070a]"
+      id="project"
+    >
+      <div class="flex justify-center items-center w-full">
+        <h1
+          class="font-[Inter] text-9xl font-bold justify-center flex min-h-screen items-center hover:text-red-700 hover:scale-80 transition-discrete duration-1000"
+        >
+          COMING SOON!
+        </h1>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="bg-[#ebebeb] h-screen flex flex-col" id="contact">
+      <div class="max-w-7xl mx-auto flex flex-col flex-1 py-6 text-[#06070a]">
+        <!-- Header -->
+        <div class="text-center">
+          <h1 class="text-6xl font-bold">LET'S CONNECT</h1>
+          <p class="text-[#06070a]/50 text-2xl font-semibold">
+            - Get in Touch W Me -
+          </p>
+        </div>
+
+        <!-- Content -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 flex-1 py-6">
+          <!-- Left Side -->
+          <div class="flex flex-col justify-between p-6">
+            <!-- Text -->
+            <div>
+              <h3 class="font-bold text-[#7231ff] text-3xl mb-4">
+                Contact Information
+              </h3>
+              <p class="font-semibold text-md mb-6">
+                Kalau anda tertarik dengan saya dan ingin bekerja sama, silahkan
+                hubungi contact information di bawah ini.
+              </p>
+            </div>
+
+            <!-- Cards -->
+            <div class="flex flex-col gap-4">
+              <div
+                class="bg-white rounded-2xl p-4 flex items-center gap-4 hover:scale-105 transition-all duration-300"
+              >
+                <div class="bg-[#7231ff] rounded-full p-3 flex-shrink-0">
+                  <img src="/mail.png" class="w-6 h-6 object-contain" />
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold">Email</h4>
+                  <p class="text-black/50">ikhsankamil0594@gmail.com</p>
+                </div>
+              </div>
+
+              <div
+                class="bg-white rounded-2xl p-4 flex items-center gap-4 hover:scale-105 transition-all duration-300"
+              >
+                <div class="bg-[#ffc01d] rounded-full p-3 flex-shrink-0">
+                  <img src="/telephone.png" class="w-6 h-6 object-contain" />
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold">Phone</h4>
+                  <p class="text-black/50">+62 857-9742-8762</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social -->
+            <div class="pt-6">
+              <h4 class="text-lg font-bold mb-3">Social Link</h4>
+              <div class="flex gap-4">
+                <img
+                  src="/github.png"
+                  class="w-8 hover:scale-105 transition-all duration-300"
+                />
+                <img
+                  src="/linkedin.png"
+                  class="w-8 hover:scale-105 transition-all duration-300"
+                />
+                <img
+                  src="/instagram.png"
+                  class="w-8 hover:scale-105 transition-all duration-300"
+                />
+                <img
+                  src="/twitter.png"
+                  class="w-8 hover:scale-105 transition-all duration-300"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side -->
+          <div>
+            <form class="bg-white w-full h-full rounded-2xl p-6 space-y-3">
+              <div>
+                <label class="block text-sm font-semibold mb-2">Nama</label>
+                <input
+                  type="text"
+                  placeholder="Nama Lengkap"
+                  class="px-2 py-1.5 border-2 rounded-xl border-gray-200 w-full focus:border-[#7231ff] focus:outline-none transition-colors duration-300 resize-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold mb-2">Email</label>
+                <input
+                  type="text"
+                  placeholder="nama@gmail.com"
+                  class="px-2 py-1.5 border-2 rounded-xl border-gray-200 w-full focus:border-[#7231ff] focus:outline-none transition-colors duration-300 resize-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold mb-2">Subject</label>
+                <input
+                  type="text"
+                  placeholder="Subject"
+                  class="px-2 py-1.5 border-2 rounded-xl border-gray-200 w-full focus:border-[#7231ff] focus:outline-none transition-colors duration-300 resize-none"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold mb-2">Pesan</label>
+                <textarea
+                  placeholder="Pesan anda"
+                  class="px-2 py-1.5 border-2 rounded-xl border-gray-200 w-full flex-1 focus:border-[#7231ff] focus:outline-none transition-colors duration-300 resize-none"
+                >
+                </textarea>
+              </div>
+              <div class="flex flex-col mt-auto">
+                <button
+                  type="submit"
+                  class="bg-linear-to-tr from-[#7231ff] to-[#c392ec] text-[#ebebeb] w-full rounded-xl py-3 mt-auto hover:scale-105 transition-all duration-300"
+                >
+                  Send Massage
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="bg-gradient-to-tr from-[#212529] to-[#06070a] text-[#ebebeb] py-12"
+    >
+      <div class="max-w-7xl mx-auto px-4 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <!-- About -->
+          <div>
+            <h3 class="text-2xl font-bold mb-4">Ikhsannkm.</h3>
+            <p class="opacity-70 leading-relaxed">
+              Full-stack Web Dev
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Links</h4>
+            <ul class="space-y-2 opacity-70">
+              <li>
+                <a
+                  href="#home"
+                  class="hover:text-[#ffc01d] transition-colors duration-200"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="hover:text-[#ffc01d] transition-colors duration-200"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#skill"
+                  class="hover:text-[#ffc01d] transition-colors duration-200"
+                  >Skills</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#project"
+                  class="hover:text-[#ffc01d] transition-colors duration-200"
+                  >Project</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="hover:text-[#ffc01d] transition-colors duration-200"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Informasi Notifikasi Update</h4>
+            <p class="opacity-70 mb-4">Subscribe untuk dapat info terbaru</p>
+            <div class="flex gap-2">
+              <input
+                type="email"
+                placeholder="Your email"
+                class="flex-1 px-4 py-2 rounded-xl bg-white/10 border border-white/20 focus:outline-none focus:border-[#ffc01d] transition-colors duration-300"
+              />
+              <button
+                class="px-6 py-2 bg-[#ffc01d] text-[#06070a] font-semibold rounded-xl hover:bg-[#ffcd4d] transition-colors duration-300"
+              >
+                Subscribe
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div
+          class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <p class="opacity-70 text-sm">
+            © 2025 Muhammad Ikhsan Kamil. All rights reserved.
+          </p>
+          <div class="flex gap-6 text-sm opacity-70">
+            <a
+              href="#"
+              class="hover:text-[#ffc01d] transition-colors duration-200"
+              >Privacy Policy</a
+            >
+            <a
+              href="#"
+              class="hover:text-[#ffc01d] transition-colors duration-200"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
